@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+body {
+    background: #0f2027;
+    background: -webkit-linear-gradient(to right, #222948, #166fb8);
+    background: linear-gradient(to right, #182038, #16219b);
+    color: #fff;
+}
+.el {
+  font-size: 28px;
+  font-weight: bold;
+  color: #154079;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.el2{
+   color: #154079;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.navbar {
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+  background: linear-gradient(135deg, #0f2027, #222247, #15249c);
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: background 0.3s ease;
+  position: relative;
+
+}
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  font-size: 30px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 20px;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #00c6ff;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s ease;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+.nav-links li a:hover {
+  color: #00c6ff;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .nav-links.footer {
+    position: absolute;
+    top: 70px;
+    right: -100%;
+    width: 100%;
+    height: calc(100vh - 70px);
+    background: #1e2a38;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+    gap: 25px;
+    transition: 0.4s ease;
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }}
+  .footer {
+  background: linear-gradient(135deg, #0f2027, #222247, #111950);
+  color: #154079;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+  }
+  .font {
+    margin: 0 auto;
+    font-size: 24px;
+    font-weight: bold;
+    color: #1d4955;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  }
+  .mo{
+    font-size: 20px;
+    font-weight: bold;
+    color: #306270;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  }
+
+  .hero {
+  height: 60vh;
+  background-image:
+    linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url("./assets/i.jpg");  
+    height: 600px;
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  text-align: center;
+}
+
+.overlay h1 {
+  color: white;
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.overlay p {
+  color: white;
+  font-size: 22px;
+}
